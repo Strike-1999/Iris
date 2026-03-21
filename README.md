@@ -1,4 +1,4 @@
-# <img src="assets/badges/iris.png" alt="Iris" style="height:1em; vertical-align:bottom;"/> Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation
+# <img src="assets/badges/iris.png" alt="Iris" style="height:1em; vertical-align:bottom;"/> Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation (CVPR2026)
 
 
 we present **Iris**, a Priors-to-Geometry Deterministic framework that injects real-world priors into the diffusion model for monocular depth estimation. Our two-stage schedule separates prior alignment at a high timestep, where Spectral-Gated Distillation transfers low-frequency real priors, from geometry refinement at a low timestep, where Spectral-Gated Consistency enforces high-frequency agreement under an over-activation constraint. Iris preserves fine details, generalizes strongly from synthetic to real scenes, and remains efficient with limited training data, achieving significant improvements across diverse real-image benchmarks and outperforming both prior diffusion-based approaches and large-scale deterministic feed-forward models. 
